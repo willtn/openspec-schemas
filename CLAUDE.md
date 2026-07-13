@@ -16,7 +16,7 @@ directory (e.g. `superpowers-bridge/`) is one self-contained schema bundle.
 - A schema is valid when `openspec schema validate <name>` passes against a project
   that has the bundle at `openspec/schemas/<name>/`. Validate locally before committing
   (see the repo README "Validation" section).
-- When adding a new schema, add its name to the `bridge` matrix in
+- When adding a new schema, add its name to the `schema` matrix in
   `.github/workflows/validate-schemas.yml` and add a row to the repo README table.
 - Editing a schema is prompt-layer work: most behavior lives in `schema.yaml`'s
   `instruction:` fields and the `templates/`. Keep template filenames in sync with the

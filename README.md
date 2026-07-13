@@ -26,7 +26,7 @@ prompt for one-shot installation, plus a manual `bash` alternative. See
 [`.github/workflows/validate-schemas.yml`](./.github/workflows/validate-schemas.yml)
 runs on every push and pull request: it installs the OpenSpec CLI, copies each
 schema into a scratch project, and runs `openspec schema validate <name>` plus a
-`openspec schemas` smoke test. Add new schemas to the workflow's `bridge` matrix.
+`openspec schemas` smoke test. Add new schemas to the workflow's `schema` matrix.
 
 To validate locally:
 

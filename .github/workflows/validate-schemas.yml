@@ -14,7 +14,7 @@ jobs:
 
     strategy:
       matrix:
-        bridge:
+        schema:
           - superpowers-bridge
 
     steps:
@@ -29,14 +29,14 @@ jobs:
       - name: Install OpenSpec CLI
         run: npm install -g @fission-ai/openspec
 
-      - name: Set up temp project + install bridge
+      - name: Set up temp project + install schema
         run: |
           mkdir -p /tmp/test-project/openspec/schemas
-          cp -R ${{ matrix.bridge }} /tmp/test-project/openspec/schemas/
+          cp -R ${{ matrix.schema }} /tmp/test-project/openspec/schemas/
 
-      - name: Validate bridge schema
+      - name: Validate schema
         working-directory: /tmp/test-project
-        run: openspec schema validate ${{ matrix.bridge }}
+        run: openspec schema validate ${{ matrix.schema }}
 
       - name: List schemas (smoke test)
         working-directory: /tmp/test-project
