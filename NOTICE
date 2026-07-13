@@ -1,0 +1,15 @@
+openspec-schemas
+================
+
+This repository is a catalog of custom OpenSpec workflow schemas.
+
+The `superpowers-bridge/` schema bundle is derived from the original work in
+JiangWay/openspec-schemas (https://github.com/JiangWay/openspec-schemas),
+licensed under the MIT License, Copyright (c) 2026 JiangWay.
+
+Modifications in this repository include repository-reference updates, removal
+of Traditional Chinese (zh-TW) translations, removal of the upstream
+version-drift monitoring workflow, and independent catalog documentation.
+
+OpenSpec: https://github.com/Fission-AI/OpenSpec
+Superpowers: https://github.com/obra/superpowers
